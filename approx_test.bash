@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 Yamamoto Soya arukahole137@gmail.com
+# SPDX-FileCopyrightText: 2026 Yamamoto Soya <arukahole137@gmail.com>
 # SPDX-License-Identifier: BSD-3-Clause
 
 ng () {                             
